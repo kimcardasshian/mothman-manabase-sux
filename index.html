@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MTG Tracker Deluxe</title>
+
+<style>
+  :root {
+    --bg: #0d0b0b;
+    --fg: #f5e9d6;
+    --panel: rgba(30, 25, 20, 0.92);
+    --border: #c2a56d;
+    --accent-red: rgba(150, 40, 40, 0.4);
+    --accent-green: rgba(40, 150, 40, 0.4);
+  }
+
+  body.light {
+    --bg: #f5e9d6;
+    --fg: #1a1a1a;
+    --panel: rgba(255, 255, 255, 0.9);
+    --border: #8b6f3a;
+    --accent-red: #ffdddd;
+    --accent-green: #ddffdd;
+  }
+
+  body {
+    background: var(--bg) url('https://i.imgur.com/8pQ0e0K.jpeg') center/cover fixed;
+    color: var(--fg);
+    font-family: "Garamond", serif;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+  }
+
+  #topBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    background: rgba(0,0,0,0.4);
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  button {
+    padding: 8px 14px;
+    margin: 5px;
+    background: #3a2f1f;
+    color: var(--fg);
+    border: 2px solid var(--border);
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+
+  button:hover {
+    background: #5a4a2f;
+  }
+
+  .playerBox {
+    background: var(--panel);
+    padding: 12px;
+    margin: 12px auto;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 12px;
+    border: 3px solid var(--border);
+    box-shadow: 0 0 12px rgba(0,0,0,0.6);
+    backdrop-filter: blur(4px);
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items:
